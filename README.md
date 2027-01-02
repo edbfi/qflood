@@ -30,7 +30,7 @@ docker run -d --name qflood --restart unless-stopped \
 
 1. Open qBittorrent at <http://localhost:8080> and log in as `admin` with the temporary password from `docker logs qflood`.
 2. Under **Tools → Options**, set your own password in **WebUI** and the default save path to `/data` in **Downloads**. Otherwise the password changes at every start and downloads land in `/config`.
-3. Open Flood at <http://localhost:3000> and create an account. Choose **qBittorrent** as the client, with the URL `http://127.0.0.1:8080` and your qBittorrent login.
+3. Open Flood at <http://localhost:3000> and create an account right away, because the first visitor can claim it. Choose **qBittorrent** as the client, with the URL `http://127.0.0.1:8080` and your qBittorrent login.
 
 > [!WARNING]
 > Without `FLOOD_AUTH=true`, Flood has no login, and anyone who can reach port 3000 has full control. That mode also needs qBittorrent to skip authentication for localhost.
